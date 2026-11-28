@@ -1,5 +1,5 @@
-def prezentare():
-    print("Ma numesc Ioana")
-    print("Invat Phyton")
+def cumparaturi():
+    print("Cumpar mere")
+    print("Cumpar pere")
 
-prezentare()    
+cumparaturi()   
