@@ -8,7 +8,7 @@ def display_line(file_path):
         content = file.readlines()
         print(data)
 
-def display_file(file_path):
+def display_text(file_path):
     with open(file_path, 'r') as file:
         content = file.read()
         print(content)
